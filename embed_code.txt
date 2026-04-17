@@ -1,0 +1,9 @@
+Video URL:
+https://gsitransform2.github.io/player/?list=https://raw.githubusercontent.com/gsitransform2/f50dc6a56237a2b9/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://gsitransform2.github.io/player/?list=https://raw.githubusercontent.com/gsitransform2/f50dc6a56237a2b9/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [Forced]): https://user-images.dizzyhost.tech/subtitles/4547e34b6eec8715f5112d3c4175fa07.srt
+  - eng (English): https://user-images.dizzyhost.tech/subtitles/4d290a3aa3714f6674b1bdad4c59baa3.srt
